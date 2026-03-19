@@ -1,0 +1,47 @@
+/* admin-style.css */
+:root { 
+    --p-green: #2d6a4f; 
+    --sidebar-bg: #1b4332; 
+    --main-bg: #f8fafc; 
+}
+
+body {
+    margin: 0;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    background-color: var(--main-bg);
+}
+
+/* SIDEBAR STAYS FIXED */
+.sidebar { 
+    width: 260px; 
+    height: 100vh; 
+    background: var(--sidebar-bg); 
+    position: fixed; 
+    left: 0; 
+    top: 0; 
+    padding: 25px; 
+    color: white; 
+    z-index: 1000; 
+}
+
+/* CONTENT PUSHES TO THE RIGHT */
+.main-content { 
+    margin-left: 260px; 
+    padding: 30px; 
+    min-height: 100vh;
+}
+
+/* LINKS */
+.nav-link { 
+    color: rgba(255,255,255,0.7); 
+    padding: 12px 15px; 
+    border-radius: 12px; 
+    text-decoration: none;
+    display: block;
+    margin-bottom: 5px;
+}
+
+.nav-link:hover, .nav-link.active { 
+    background: rgba(255,255,255,0.1); 
+    color: white; 
+}
